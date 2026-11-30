@@ -384,3 +384,12 @@ This project is intended for learning, experimentation, and portfolio developmen
 **If you enjoyed NOVA, don't forget to ⭐ the repository!**
 
 </div>
+### 🌌 NOVA
+
+**A New Dimension of Authentication UI**
+
+Built with ❤️ using HTML, CSS & JavaScript.
+
+<br/>
+
+*✨ Simple Code. Futuristic Vision. Limitless Possibilities.*
