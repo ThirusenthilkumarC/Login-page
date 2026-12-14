@@ -1,4 +1,4 @@
-
+<hr>
 <div align="center">
 
 <!-- Animated Typing Header -->
