@@ -1,4 +1,6 @@
 
+<div align="center">
+
 <!-- Animated Typing Header -->
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=NOVA+—+Futuristic+Login+Experience;A+New+Dimension+of+Authentication+UI;Glassmorphism+%E2%80%A2+Neon+Glow+%E2%80%A2+Smooth+Motion" alt="NOVA Typing Animation" />
 
